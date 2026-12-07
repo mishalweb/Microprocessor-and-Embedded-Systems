@@ -1,4 +1,4 @@
-
+﻿
 # 🔌 Microprocessor and Embedded Systems (MAES)
 
 ![University](https://img.shields.io/badge/University-AIUB-003478?style=for-the-badge)
@@ -38,11 +38,11 @@ and the integration of software with electronic hardware.
 | [Final-term Slides](Slides/FINAL/) | Final-term theory lectures and presentations |
 | [Lab Manuals](Lab%20Manual/) | Laboratory experiment instructions |
 | [Lab Reports](Lab%20Report/) | Group 7 laboratory reports |
-| [Arduino Introduction](Introduction%20to%20Arduino%20before%20Exp1%20SP2025-26%201.pptx) | Introduction to Arduino |
-| [Midterm Assignment](MES%20Sec%20ALL%20Assignment%20Mid%20Summer%202025-26.pdf) | Midterm assignment materials |
-| [Final-term Assignment](Assignment1F_Summer%202025-26.docx) | Final-term assignment |
-| [Lab 9](MAES_LAB9_G7.pdf) | Experiment 9 lab report |
-| [Project Report](MAES_PROJECT_G7.pdf) | Group 7 embedded systems project |
+| [Arduino Introduction](Slides/MID/Introduction%20to%20Arduino%20before%20Exp1%20SP2025-26%201.pptx) | Introduction to Arduino |
+| [Midterm Assignment](Assignments/MES%20Sec%20ALL%20Assignment%20Mid%20Summer%202025-26.pdf) | Midterm assignment materials |
+| [Final-term Assignment](Assignments/Assignment1F_Summer%202025-26.docx) | Final-term assignment |
+| [Lab 9](Lab%20Report/MAES_LAB9_G7.pdf) | Experiment 9 lab report |
+| [Project Report](Project/MAES_PROJECT_G7.pdf) | Group 7 embedded systems project |
 
 ## 📚 Topics Covered
 
@@ -91,7 +91,7 @@ and the integration of software with electronic hardware.
 The repository includes the embedded systems project
 documentation prepared by Group 7.
 
-📄 [View Project Report](MAES_PROJECT_G7.pdf)
+📄 [View Project Report](Project/MAES_PROJECT_G7.pdf)
 
 ## 📁 Repository Structure
 
@@ -148,3 +148,4 @@ and maintain academic integrity.
 ---
 
 ⭐ If you find this repository helpful, consider giving it a star.
+
