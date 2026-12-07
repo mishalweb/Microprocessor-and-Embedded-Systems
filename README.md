@@ -97,16 +97,14 @@ documentation prepared by Group 7.
 
 ```
 Microprocessor-and-Embedded-Systems/
+├── Assignments/
+├── Images/
 ├── Lab Manual/
 ├── Lab Report/
+├── Project/
 ├── Slides/
 │   ├── MID/
 │   └── FINAL/
-├── Assignment Materials
-├── Arduino Introduction
-├── Experiment 9 Documents
-├── Project Report
-├── Images and Figures
 └── README.md
 ```
 
@@ -148,4 +146,5 @@ and maintain academic integrity.
 ---
 
 ⭐ If you find this repository helpful, consider giving it a star.
+
 
